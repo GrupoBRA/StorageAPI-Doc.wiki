@@ -43,20 +43,21 @@ O endpoint retornará uma "promise" para o upload enviado, conforme exemplo abai
 
 ```Javascript
 {
-    "success": true,
-    "data": {
-        "StorageAPI": {
-            "send_id": "abcd123",
-            "timestamp": 121212333,
-            "promises": [
-                {
-                    "promise_id": "abcd123"
-                },
-                {
-                    "promise_id": "cccdddaaa123"
-                }
-            ]
-        }
-    }
+   "success":true,
+   "data":{
+      "StorageAPI":{
+         "send_id":"abcd123",
+         "promises":[
+            {
+               "promise_id":"abcd123",
+               "timestamp":123123123
+            },
+            {
+               "promise_id":"cccdddaaa123",
+               "timestamp":13322994
+            }
+         ]
+      }
+   }
 }
 ``` 
