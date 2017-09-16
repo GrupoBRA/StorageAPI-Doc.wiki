@@ -83,3 +83,7 @@ O endpoint retornará uma "promise" para o upload enviado, conforme exemplo abai
    }
 }
 ``` 
+
+## Consultando o status de uma promise
+
+### [GET] /v2/pessoa-fisica/{pf_id}/{send_id}/
