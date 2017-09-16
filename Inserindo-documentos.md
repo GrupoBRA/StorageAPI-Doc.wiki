@@ -12,6 +12,8 @@ Versão 2.0.0
 * id
 * data
 
+Payload:
+
 ```Javascript
 {
    "files":[
@@ -34,3 +36,27 @@ Versão 2.0.0
    }
 }
 ```
+
+Retorno:
+
+O endpoint retornará uma "promise" para o upload enviado, conforme exemplo abaixo:
+
+```Javascript
+{
+    "success": true,
+    "data": {
+        "StorageAPI": {
+            "send_id": "abcd123",
+            "timestamp": 121212333,
+            "promises": [
+                {
+                    "promise_id": "abcd123"
+                },
+                {
+                    "promise_id": "cccdddaaa123"
+                }
+            ]
+        }
+    }
+}
+``` 
