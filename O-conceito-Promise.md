@@ -62,6 +62,9 @@ Estrutura de uma Promise:
 }
 ```
 
+Explicando as posições chave:
+
 * send_id: identifica a promise;
 * timestamp_start: momento em que a promise foi iniciada no back-end;
 * timestamp_end: momento em que o back-end concluiu a promise;
+* send_status_code: 200 para promise concluída ou 206 para em processamento;
