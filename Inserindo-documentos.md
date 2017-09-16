@@ -87,3 +87,48 @@ O endpoint retornará uma "promise" para o upload enviado, conforme exemplo abai
 ## Consultando o status de uma promise
 
 ### [GET] /v2/pessoa-fisica/{pf_id}/{send_id}/
+
+Retorno:
+
+```Javascript
+{
+   "success":true,
+   "data":{
+      "StorageAPI":{
+         "send_id":"abcd123",
+         "timestamp_start":121212333,
+         "timestamp_end":1211212334,
+         "send_status_code":200,
+         "files":[
+            {
+               "file_id":"abcd123",
+               "name":"DOC0025.jpg",
+               "sha1":"38c34f6453ab1cef08d42618438e6380fac3ed13",
+               "timestamp_start":123123123,
+               "timestamp_end":null,
+               "status":201,
+               "url":"https://s3.amazonaws.com/abcd123.jpg"
+            },
+            {
+               "file_id":"abcd555",
+               "name":"DOC0026.jpg",
+               "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
+               "timestamp_start":123123123,
+               "timestamp_end":321321321,
+               "status":201,
+               "url":"https://s3.amazonaws.com/abcd555.jpg"
+            },
+            {
+               "file_id":"abcd577",
+               "name":"DOC0027.jpg",
+               "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
+               "timestamp_start":123123123,
+               "timestamp_end":321321321,
+               "status":415,
+               "url":null
+            }
+         ]
+      }
+   }
+}
+```
