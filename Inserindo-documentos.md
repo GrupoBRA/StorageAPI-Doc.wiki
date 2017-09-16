@@ -57,7 +57,7 @@ O endpoint retornará uma "promise" para o upload enviado, conforme exemplo abai
                "sha1":"38c34f6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":null,
-               "status":202,
+               "status_code":202,
                "url":null
             },
             {
@@ -66,7 +66,7 @@ O endpoint retornará uma "promise" para o upload enviado, conforme exemplo abai
                "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":321321321,
-               "status":201,
+               "status_code":201,
                "url":"https://s3.amazonaws.com/abcd555.jpg"
             },
             {
@@ -75,7 +75,7 @@ O endpoint retornará uma "promise" para o upload enviado, conforme exemplo abai
                "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":321321321,
-               "status":415,
+               "status_code":415,
                "url":null
             }
          ]
@@ -106,7 +106,7 @@ Retorno:
                "sha1":"38c34f6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":null,
-               "status":201,
+               "status_code":201,
                "url":"https://s3.amazonaws.com/abcd123.jpg"
             },
             {
@@ -115,7 +115,7 @@ Retorno:
                "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":321321321,
-               "status":201,
+               "status_code":201,
                "url":"https://s3.amazonaws.com/abcd555.jpg"
             },
             {
@@ -124,7 +124,7 @@ Retorno:
                "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":321321321,
-               "status":415,
+               "status_code":415,
                "url":null
             }
          ]
@@ -132,3 +132,20 @@ Retorno:
    }
 }
 ```
+
+Explicando:
+
+A posição "send_status_code" retorna o status code que identifica se o lote foi aceito para processamento ou não:
+
+* 200, caso o lote todo já tenha sido processado;
+* 206, caso algum dos arquivos do lote ainda esteja sendo processado;
+* 40*, em caso de erros de requisição do front-end;
+* 50*, em caso de erro interno no back-end;
+
+Individualmente, cada arquivo remetido também retorna um status code que identifica se o arquivo foi processado com sucesso, se está aguardando processamento ou se foi recusado pela API.
+
+* 201, em caso de sucesso;
+* 202, caso tenha sido aceito para processamento;
+* 40*, caso o front-end tenha submetido uma requisição inconsistente;
+* 415, caso o formato de arquivo remetido não seja suportado;
+* 50*, caso durante o processamento do arquivo, o back-end tenha encontrado uma exceção não tratada;
