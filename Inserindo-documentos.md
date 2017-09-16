@@ -52,31 +52,46 @@ O endpoint retornará uma "promise" para o upload enviado, conforme exemplo abai
          "send_status_code":206,
          "files":[
             {
-               "file_id":"abcd123",
+               "file_id":"{hash}",
                "name":"DOC0025.jpg",
                "sha1":"38c34f6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":null,
                "status_code":202,
-               "url":null
+               "url":null,
+               "width":null,
+               "height":null,
+               "upload_tipo_cod":[
+                  0
+               ]
             },
             {
-               "file_id":"abcd555",
+               "file_id":"{hash}",
                "name":"DOC0026.jpg",
                "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":321321321,
                "status_code":201,
-               "url":"https://s3.amazonaws.com/abcd555.jpg"
+               "url":"https://s3.amazonaws.com/{hash}.jpg",
+               "width":970,
+               "height":615,
+               "upload_tipo_cod":[
+                  0
+               ]
             },
             {
-               "file_id":"abcd577",
+               "file_id":"{hash}",
                "name":"DOC0027.jpg",
                "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":321321321,
                "status_code":415,
-               "url":null
+               "url":null,
+               "width":null,
+               "height":null,
+               "upload_tipo_cod":[
+                  0
+               ]
             }
          ]
       }
@@ -192,31 +207,46 @@ Retorno:
          "send_status_code":200,
          "files":[
             {
-               "file_id":"abcd123",
+               "file_id":"{hash}",
                "name":"DOC0025.jpg",
                "sha1":"38c34f6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":null,
                "status_code":201,
-               "url":"https://s3.amazonaws.com/abcd123.jpg"
+               "url":"https://s3.amazonaws.com/{hash}.jpg",
+               "width":970,
+               "height":615,
+               "upload_tipo_cod":[
+                  1
+               ]
             },
             {
-               "file_id":"abcd555",
+               "file_id":"{hash}",
                "name":"DOC0026.jpg",
                "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":321321321,
                "status_code":201,
-               "url":"https://s3.amazonaws.com/abcd555.jpg"
+               "url":"https://s3.amazonaws.com/{hash}.jpg",
+               "width":970,
+               "height":615,
+               "upload_tipo_cod":[
+                  1
+               ]
             },
             {
-               "file_id":"abcd577",
+               "file_id":"{hash}",
                "name":"DOC0027.jpg",
                "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":321321321,
                "status_code":415,
-               "url":null
+               "url":null,
+               "width":null,
+               "height":null,
+               "upload_tipo_cod":[
+                  0
+               ]
             }
          ]
       }
