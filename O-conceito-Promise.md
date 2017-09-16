@@ -61,3 +61,7 @@ Estrutura de uma Promise:
    }
 }
 ```
+
+* send_id: identifica a promise;
+* timestamp_start: momento em que a promise foi iniciada no back-end;
+* timestamp_end: momento em que o back-end concluiu a promise;
