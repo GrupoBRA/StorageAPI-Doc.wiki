@@ -47,14 +47,27 @@ O endpoint retornará uma "promise" para o upload enviado, conforme exemplo abai
    "data":{
       "StorageAPI":{
          "send_id":"abcd123",
+         "timestamp_start":121212333,
+         "timestamp_end":null,
+         "send_status":"queued",
          "promises":[
             {
-               "promise_id":"abcd123",
-               "timestamp":123123123
+               "file_id":"abcd123",
+               "name":"DOC0025.jpg",
+               "sha1":"38c34f6453ab1cef08d42618438e6380fac3ed13",
+               "timestamp_start":123123123,
+               "timestamp_end":null,
+               "status":"queued",
+               "url":null
             },
             {
-               "promise_id":"cccdddaaa123",
-               "timestamp":13322994
+               "file_id":"abcd555",
+               "name":"DOC0026.jpg",
+               "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
+               "timestamp_start":123123123,
+               "timestamp_end":321321321,
+               "status":"ok",
+               "url":"https://s3.amazonaws.com/abcd555.jpg"
             }
          ]
       }
