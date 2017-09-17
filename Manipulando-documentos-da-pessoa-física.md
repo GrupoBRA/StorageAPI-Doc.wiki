@@ -101,7 +101,7 @@ O endpoint retornará uma "promise" para o upload enviado, conforme exemplo abai
 }
 ``` 
 
-## Obtendo a lista de promises de uma pessoa física
+## Consultando a lista de promises de uma pessoa física
 
 ### [GET] /v2/pessoa-fisica/{pf_id}/promises/
 
