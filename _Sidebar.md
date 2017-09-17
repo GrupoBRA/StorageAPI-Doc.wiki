@@ -1,5 +1,5 @@
 * [Home](#)
 * [O conceito Promise](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/O-conceito-Promise)
 * [Upload com promise](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos-da-pessoa-f%C3%ADsica#post-v2pessoa-fisicapf_id)
-* [Obtendo a lista de promises](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos-da-pessoa-f%C3%ADsica#get-v2pessoa-fisicapf_idpromises)
-* [Obtendo o status de uma promise](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos-da-pessoa-f%C3%ADsica#get-v2pessoa-fisicapf_idsend_id)
+* [Consultando a lista de promises](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos-da-pessoa-f%C3%ADsica#get-v2pessoa-fisicapf_idpromises)
+* [Consultando o status de uma promise](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos-da-pessoa-f%C3%ADsica#consultando-o-status-de-uma-promise)
