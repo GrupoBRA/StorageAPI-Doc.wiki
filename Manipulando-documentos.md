@@ -396,5 +396,13 @@ Abaixo vemos o exemplo de uma requisição de retornar documentos de uma determi
 **Output**
 
 ```Javascript
-
+{
+   "file":{
+      "file_id":"{hash}",
+      "upload_tipo_cod":[
+         2,
+         3
+      ]
+   }
+}
 ```
