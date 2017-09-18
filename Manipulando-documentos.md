@@ -383,3 +383,18 @@ Abaixo vemos o exemplo de uma requisição de retornar documentos de uma determi
    }
 }
 ```
+
+## Alterando o tipo de um documento
+
+### [PATCH] /v2/doc/doc-type/{file_id}/
+
+**Input**
+
+* {file_id}
+* [upload_tipo_cod]
+
+**Output**
+
+```Javascript
+
+```
