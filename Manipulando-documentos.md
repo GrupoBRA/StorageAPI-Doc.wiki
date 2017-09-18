@@ -277,12 +277,26 @@ Individualmente, cada arquivo remetido também retorna um status code que identi
             {
                "file_id":"{hash}",
                "name":"DOC0025.jpg",
-               "mime-type": "image/jpeg",
-               "url": "url-do-arquivo.jpg",
-               "width": 675,
-               "height": 325,
+               "mime-type":"image/jpeg",
+               "url":"url-do-arquivo.jpg",
+               "width":675,
+               "height":325,
                "upload_tipo_cod":[
-                  0, 3, 8
+                  0,
+                  3,
+                  8
+               ]
+            },
+            {
+               "file_id":"{hash}",
+               "name":"DOC0028.jpeg",
+               "mime-type":"image/jpeg",
+               "url":"url-do-arquivo.jpg",
+               "width":300,
+               "height":320,
+               "upload_tipo_cod":[
+                  2,
+                  4
                ]
             }
          ]
@@ -302,3 +316,27 @@ Individualmente, cada arquivo remetido também retorna um status code que identi
 
 **Output**
 
+```Javascript
+{
+   "success":true,
+   "data":{
+      "StorageAPI":{
+         "files":[
+            {
+               "file_id":"{hash}",
+               "name":"DOC0025.jpg",
+               "mime-type":"image/jpeg",
+               "url":"url-do-arquivo.jpg",
+               "width":675,
+               "height":325,
+               "upload_tipo_cod":[
+                  0,
+                  3,
+                  8
+               ]
+            }
+         ]
+      }
+   }
+}
+```
