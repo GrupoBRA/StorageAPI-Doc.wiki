@@ -3,3 +3,4 @@
 * [Upload com promise](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#upload-com-promise)
 * [Consultando a lista de promises](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#consultando-a-lista-de-promises-de-um-ref_id)
 * [Consultando o status de uma promise](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#consultando-o-status-de-uma-promise)
+* [Obtendo a lista de documentos de uma referência](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#obtendo-a-lista-de-todos-os-documentos-de-uma-ref_id)
