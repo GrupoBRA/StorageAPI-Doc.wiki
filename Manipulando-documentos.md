@@ -188,7 +188,7 @@ Retorno:
 
 ## Consultando o status de uma promise
 
-### [GET] /v2/promise/{pf_id}/{send_id}/
+### [GET] /v2/promise/{send_id}/
 
 Retorno:
 
