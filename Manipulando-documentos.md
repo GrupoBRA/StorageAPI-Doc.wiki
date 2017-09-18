@@ -268,6 +268,12 @@ Individualmente, cada arquivo remetido também retorna um status code que identi
 
 ### [GET] /v2/docs/{ref_id}/
 
+**Input**
+
+* {ref_id}
+
+**Output**
+
 ```Javascript
 {
    "success":true,
@@ -315,6 +321,8 @@ Individualmente, cada arquivo remetido também retorna um status code que identi
 * {upload_tipo_cod}
 
 **Output**
+
+Abaixo vemos o exemplo de uma requisição de retornar documentos de uma determinada {ref_id} onde o {upload_tipo_cod} requisitado foi "3":
 
 ```Javascript
 {
