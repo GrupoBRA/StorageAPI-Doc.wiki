@@ -7,3 +7,4 @@
 * [Obtendo a lista de documentos de uma referência pelo tipo de documento](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#consultando-documentos-de-uma-ref_id-pelo-tipo-de-documento)
 * [Obtendo os detalhes de um documento](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#obtendo-os-detalhes-de-um-documento)
 * [Alterando o tipo de um documento](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#alterando-o-tipo-de-um-documento)
+* [Removendo um documento](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#removendo-um-documento)
