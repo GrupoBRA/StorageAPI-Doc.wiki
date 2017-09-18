@@ -9,10 +9,9 @@ Versão 2.0.0
 * {ref_id}
 * name
 * mime-type
-* sha1
 * upload_tipo_cod
-* id
 * data
+* checksum
 
 Payload:
 
@@ -22,10 +21,14 @@ Payload:
       {
          "name":"DOC0025.jpg",
          "mime-type":"image/jpeg",
-         "upload_tipo_cod":11,
+         "upload_tipo_cod":[
+            2,
+            11
+         ],
          "data":"/9j/4R1IRXhpZgAATU0AKgAAAAgADAEAAAMAAAABA80AAAEBAAMAAAABAmcAAAECAAMAAAADAAAAngEGAA..."
       }
    ],
+   "checksum":"abcdddddd",
    "device":{
       "id":"4782b0e77c00b724",
       "log":{
