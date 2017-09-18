@@ -348,3 +348,38 @@ Abaixo vemos o exemplo de uma requisição de retornar documentos de uma determi
    }
 }
 ```
+
+## Obtendo os detalhes de um documento
+
+### [GET] /v2/doc/{file_id}/
+
+**Input**
+
+* {file_id}
+
+**Output**
+
+```Javascript
+{
+   "success":true,
+   "data":{
+      "StorageAPI":{
+         "file":{
+            "file_id":"{hash}",
+            "name":"DOC0025.jpg",
+            "mime-type":"image/jpeg",
+            "url":"url-do-arquivo.jpg",
+            "width":675,
+            "height":325,
+            "upload_tipo_cod":[
+               0,
+               3,
+               8
+            ],
+            "timestamp":123123,
+            "owner":"Vinícius Pozzebon"
+         }
+      }
+   }
+}
+```
