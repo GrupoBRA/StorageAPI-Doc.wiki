@@ -406,3 +406,19 @@ Abaixo vemos o exemplo de uma requisição de retornar documentos de uma determi
    }
 }
 ```
+
+## Removendo um documento
+
+### [DELETE] /v2/doc/{file_id}/delete/
+
+**Input**
+
+* {file_id}
+
+**Output**
+
+Status code:
+
+* 200, em caso de sucesso;
+* 40*, em caso de erros de requisição do front-end;
+* 50*, em caso de erro interno no back-end;
