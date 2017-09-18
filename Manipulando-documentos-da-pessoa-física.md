@@ -2,11 +2,11 @@ Versão 2.0.0
 
 ## Upload com promise
 
-### [POST] /v2/pessoa-fisica/{pf_id}/
+### [POST] /v2/upload/{ref_id}/
 
 **Input**
 
-* {pf_id}
+* {ref_id}
 * name
 * mime-type
 * sha1
@@ -22,9 +22,7 @@ Payload:
       {
          "name":"DOC0025.jpg",
          "mime-type":"image/jpeg",
-         "sha1":"38c34f6453ab1cef08d42618438e6380fac3ed13",
          "upload_tipo_cod":11,
-         "id":"ddf80ed94f74ff96810f4f8f3e0de6",
          "data":"/9j/4R1IRXhpZgAATU0AKgAAAAgADAEAAAMAAAABA80AAAEBAAMAAAABAmcAAAECAAMAAAADAAAAngEGAA..."
       }
    ],
@@ -56,7 +54,6 @@ O endpoint retornará uma "promise" para o upload enviado, conforme exemplo abai
             {
                "file_id":"{hash}",
                "name":"DOC0025.jpg",
-               "sha1":"38c34f6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":null,
                "status_code":202,
@@ -70,7 +67,6 @@ O endpoint retornará uma "promise" para o upload enviado, conforme exemplo abai
             {
                "file_id":"{hash}",
                "name":"DOC0026.jpg",
-               "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":321321321,
                "status_code":201,
@@ -84,7 +80,6 @@ O endpoint retornará uma "promise" para o upload enviado, conforme exemplo abai
             {
                "file_id":"{hash}",
                "name":"DOC0027.jpg",
-               "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":321321321,
                "status_code":415,
@@ -103,7 +98,7 @@ O endpoint retornará uma "promise" para o upload enviado, conforme exemplo abai
 
 ## Consultando a lista de promises de uma pessoa física
 
-### [GET] /v2/pessoa-fisica/{pf_id}/promises/
+### [GET] /v2/promises/{ref_id}/
 
 Retorno:
 
@@ -122,7 +117,6 @@ Retorno:
                   {
                      "file_id":"{hash}",
                      "name":"DOC0025.jpg",
-                     "sha1":"38c34f6453ab1cef08d42618438e6380fac3ed13",
                      "timestamp_start":123123123,
                      "timestamp_end":null,
                      "status_code":201,
@@ -144,7 +138,6 @@ Retorno:
                   {
                      "file_id":"{hash}",
                      "name":"DOC0025.jpg",
-                     "sha1":"38c34f6453ab1cef08d42618438e6380fac3ed13",
                      "timestamp_start":123123123,
                      "timestamp_end":null,
                      "status_code":201,
@@ -158,7 +151,6 @@ Retorno:
                   {
                      "file_id":"{hash}",
                      "name":"DOC0026.jpg",
-                     "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
                      "timestamp_start":123123123,
                      "timestamp_end":321321321,
                      "status_code":201,
@@ -173,7 +165,6 @@ Retorno:
                   {
                      "file_id":"{hash}",
                      "name":"DOC0027.jpg",
-                     "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
                      "timestamp_start":123123123,
                      "timestamp_end":321321321,
                      "status_code":415,
@@ -194,7 +185,7 @@ Retorno:
 
 ## Consultando o status de uma promise
 
-### [GET] /v2/pessoa-fisica/{pf_id}/{send_id}/
+### [GET] /v2/promise/{pf_id}/{send_id}/
 
 Retorno:
 
@@ -211,7 +202,6 @@ Retorno:
             {
                "file_id":"{hash}",
                "name":"DOC0025.jpg",
-               "sha1":"38c34f6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":null,
                "status_code":201,
@@ -225,7 +215,6 @@ Retorno:
             {
                "file_id":"{hash}",
                "name":"DOC0026.jpg",
-               "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":321321321,
                "status_code":201,
@@ -239,7 +228,6 @@ Retorno:
             {
                "file_id":"{hash}",
                "name":"DOC0027.jpg",
-               "sha1":"asdasd6453ab1cef08d42618438e6380fac3ed13",
                "timestamp_start":123123123,
                "timestamp_end":321321321,
                "status_code":415,
