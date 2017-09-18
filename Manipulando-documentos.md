@@ -263,3 +263,42 @@ Individualmente, cada arquivo remetido também retorna um status code que identi
 * 40*, caso o front-end tenha submetido uma requisição inconsistente;
 * 415, caso o formato de arquivo remetido não seja suportado;
 * 50*, caso durante o processamento do arquivo, o back-end tenha encontrado uma exceção não tratada;
+
+## Obtendo a lista de todos os documentos de uma {ref_id}
+
+### [GET] /v2/docs/{ref_id}/
+
+```Javascript
+{
+   "success":true,
+   "data":{
+      "StorageAPI":{
+         "files":[
+            {
+               "file_id":"{hash}",
+               "name":"DOC0025.jpg",
+               "mime-type": "image/jpeg",
+               "url": "url-do-arquivo.jpg",
+               "width": 675,
+               "height": 325,
+               "upload_tipo_cod":[
+                  0, 3, 8
+               ]
+            }
+         ]
+      }
+   }
+}
+```
+
+## Consultando documentos de uma {ref_id} pelo tipo de documento
+
+### [GET] /v2/docs/{ref_id}/{upload_tipo_cod}/
+
+**Input**
+
+* {ref_id}
+* {upload_tipo_cod}
+
+**Output**
+
