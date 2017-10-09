@@ -317,9 +317,9 @@ Individualmente, cada arquivo remetido também retorna um status code que identi
 }
 ```
 
-> Obsoleto
-
 ## Consultando documentos de uma {ref_id} pelo tipo de documento
+
+> Obsoleto
 
 ### [GET] /v2/docs/{ref_id}/{upload_tipo_cod}/
 
@@ -379,6 +379,9 @@ Abaixo vemos o exemplo de uma requisição de retornar documentos de uma determi
             "url":"url-do-arquivo.jpg",
             "width":675,
             "height":325,
+            "coordinate_x": 90,
+            "coordinate_y": 120,
+            "rotate": 90.00,
             "upload_tipo_cod":[
                0,
                3,
