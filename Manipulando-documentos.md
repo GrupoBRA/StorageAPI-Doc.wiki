@@ -417,6 +417,21 @@ Abaixo vemos o exemplo de uma requisição de retornar documentos de uma determi
    }
 }
 ```
+## Alterando meta data de uma imagem
+
+### PUT /v2/doc/meta/{file_id}/
+
+Payload: 
+
+```Javascript
+{
+   "width":675,
+   "height":325,
+   "coordinate_x":90,
+   "coordinate_y":120,
+   "rotate":-90.00
+}
+```
 
 ## Removendo um documento
 
