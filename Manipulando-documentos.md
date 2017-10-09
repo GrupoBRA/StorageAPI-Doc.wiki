@@ -287,6 +287,9 @@ Individualmente, cada arquivo remetido também retorna um status code que identi
                "url":"url-do-arquivo.jpg",
                "width":675,
                "height":325,
+               "coordinate_x": 90,
+               "coordinate_y": 120,
+               "rotate": 90.00,
                "upload_tipo_cod":[
                   0,
                   3,
@@ -300,6 +303,9 @@ Individualmente, cada arquivo remetido também retorna um status code que identi
                "url":"url-do-arquivo.jpg",
                "width":300,
                "height":320,
+               "coordinate_x": 90,
+               "coordinate_y": 120,
+               "rotate": 90.00,
                "upload_tipo_cod":[
                   2,
                   4
@@ -310,6 +316,8 @@ Individualmente, cada arquivo remetido também retorna um status code que identi
    }
 }
 ```
+
+> Obsoleto
 
 ## Consultando documentos de uma {ref_id} pelo tipo de documento
 
