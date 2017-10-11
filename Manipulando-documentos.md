@@ -428,8 +428,19 @@ Payload:
    "width":675,
    "height":325,
    "coordinate_x":90,
-   "coordinate_y":120,
-   "rotate":-90.00
+   "coordinate_y":120
+}
+```
+
+## Alterando a rotação de uma imagem
+
+### PUT /v2/doc/meta/rotate/{file_id}/
+
+Payload: 
+
+```Javascript
+{
+   "rotate":-90.00,
 }
 ```
 
