@@ -6,5 +6,7 @@
 * [Obtendo a lista de todos os documentos de uma referência](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#obtendo-a-lista-de-todos-os-documentos-de-uma-ref_id)
 * [Obtendo a lista de documentos de uma referência pelo tipo de documento](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#consultando-documentos-de-uma-ref_id-pelo-tipo-de-documento)
 * [Obtendo os detalhes de um documento](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#obtendo-os-detalhes-de-um-documento)
+* [Recortando uma imagem](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#alterando-meta-data-de-uma-imagem)
+* [Rotacionando uma imagem](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#alterando-a-rota%C3%A7%C3%A3o-de-uma-imagem)
 * [Alterando o tipo de um documento](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#alterando-o-tipo-de-um-documento)
 * [Removendo um documento](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#removendo-um-documento)
