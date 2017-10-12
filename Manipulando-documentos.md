@@ -359,7 +359,7 @@ Abaixo vemos o exemplo de uma requisição de retornar documentos de uma determi
 
 ## Obtendo os detalhes de um documento
 
-### [GET] /v2/doc/{file_id}/
+### [GET] /v2/doc/{ref_id}/{file_id}/
 
 **Input**
 
