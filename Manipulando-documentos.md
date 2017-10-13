@@ -398,7 +398,7 @@ Abaixo vemos o exemplo de uma requisição de retornar documentos de uma determi
                     99
                 ]
             },
-            "owner": {
+            "author": {
                 "oid": null,
                 "uupfid": "ddf80ed94f74ff96810f4f8f3e0de6",
                 "nome": "Filipe Torres 2",
