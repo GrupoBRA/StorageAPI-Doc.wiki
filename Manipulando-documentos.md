@@ -279,6 +279,7 @@ Individualmente, cada arquivo remetido também retorna um status code que identi
    "success":true,
    "data":{
       "StorageAPI":{
+         "data_hora_cache":"2017-01-01 20:50:48",
          "files":[
             {
                "file_id":"{hash}",
@@ -287,14 +288,20 @@ Individualmente, cada arquivo remetido também retorna um status code que identi
                "url":"url-do-arquivo.jpg",
                "width":675,
                "height":325,
-               "coordinate_x": 90,
-               "coordinate_y": 120,
-               "rotate": 90.00,
+               "coordinate_x":90,
+               "coordinate_y":120,
+               "rotate":90.00,
                "upload_tipo_cod":[
                   0,
                   3,
                   8
-               ]
+               ],
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Nome do autor",
+                  "timestamp":123123
+               }
             },
             {
                "file_id":"{hash}",
@@ -303,13 +310,19 @@ Individualmente, cada arquivo remetido também retorna um status code que identi
                "url":"url-do-arquivo.jpg",
                "width":300,
                "height":320,
-               "coordinate_x": 90,
-               "coordinate_y": 120,
-               "rotate": 90.00,
+               "coordinate_x":90,
+               "coordinate_y":120,
+               "rotate":90.00,
                "upload_tipo_cod":[
                   2,
                   4
-               ]
+               ],
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Nome do autor",
+                  "timestamp":123123
+               }
             }
          ]
       }
