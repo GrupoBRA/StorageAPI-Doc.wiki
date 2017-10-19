@@ -9,3 +9,9 @@ Welcome to the StorageAPI-Doc wiki!
 * [Obtendo a lista de documentos de uma referência pelo tipo de documento](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#consultando-documentos-de-uma-ref_id-pelo-tipo-de-documento)
 * [Obtendo os detalhes de um documento](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#obtendo-os-detalhes-de-um-documento)
 * [Alterando o tipo de um documento](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#alterando-o-tipo-de-um-documento)
+
+
+***
+Créditos:
+- Projeto: [Vinícius Pozzebon](https://github.com/vpozzebon), em 18/09/2017
+- Desenvolvimento: [Feliphe Bueno](https://github.com/feliphebueno), em 09/2017
