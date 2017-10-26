@@ -384,30 +384,31 @@ Abaixo vemos o exemplo de uma requisição de retornar documentos de uma determi
 
 ```Javascript
 {
-    "success": true,
-    "data": {
-        "StorageAPI": {
-            "file": {
-                "file_id": "69f65b3072f0eb0a0cd104f55d3420.jpg",
-                "name": "1(1160).jpg",
-                "url": "https://alpha-onxerp.s3-accelerate.amazonaws.com/69f65b3072f0eb0a0cd104f55d3420.jpg",
-                "coordinate_x": null,
-                "coordinate_y": null,
-                "width": 1370,
-                "height": 587,
-                "rotate": null,
-                "upload_tipo_cod": [
-                    99
-                ]
-            },
-            "author": {
-                "oid": null,
-                "uupfid": "ddf80ed94f74ff96810f4f8f3e0de6",
-                "nome": "Filipe Torres 2",
-                "timestamp": 1507243911
-            }
-        }
-    }
+   "success":true,
+   "data":{
+      "StorageAPI":{
+         "file":{
+            "file_id":"69f65b3072f0eb0a0cd104f55d3420.jpg",
+            "name":"1(1160).jpg",
+            "url":"https://alpha-onxerp.s3-accelerate.amazonaws.com/69f65b3072f0eb0a0cd104f55d3420.jpg",
+            "coordinate_x":null,
+            "coordinate_y":null,
+            "width":1370,
+            "height":587,
+            "rotate":null,
+            "meta_view":"",
+            "upload_tipo_cod":[
+               99
+            ]
+         },
+         "author":{
+            "oid":null,
+            "uupfid":"ddf80ed94f74ff96810f4f8f3e0de6",
+            "nome":"Filipe Torres 2",
+            "timestamp":1507243911
+         }
+      }
+   }
 }
 ```
 
