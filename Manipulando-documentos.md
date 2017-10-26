@@ -291,6 +291,7 @@ Individualmente, cada arquivo remetido também retorna um status code que identi
                "coordinate_x":90,
                "coordinate_y":120,
                "rotate":90.00,
+               "meta_view": "",               
                "upload_tipo_cod":[
                   0,
                   3,
@@ -313,6 +314,7 @@ Individualmente, cada arquivo remetido também retorna um status code que identi
                "coordinate_x":90,
                "coordinate_y":120,
                "rotate":90.00,
+               "meta_view": "",               
                "upload_tipo_cod":[
                   2,
                   4
