@@ -449,6 +449,10 @@ Payload:
 }
 ```
 
+Retorno:
+
+> Status code: 200
+
 ## Alterando a rotação de uma imagem
 
 ### PUT /v2/doc/meta/rotate/{file_id}/
@@ -460,6 +464,26 @@ Payload:
    "rotate":-90.00,
 }
 ```
+
+Retorno:
+
+> Status code: 200
+
+## Alterando meta view de uma imagem
+
+### PUT /v2/doc/meta_view/{file_id}/
+
+Payload: 
+
+```Javascript
+{
+   "meta_view":"text"
+}
+```
+
+Retorno:
+
+> Status code: 200
 
 ## Removendo um documento
 
