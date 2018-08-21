@@ -13,6 +13,14 @@ Versão 2.0.0
 * data
 * checksum
 
+**Extensões suportadas**
+
+ - .jpg, .png, .svg, .gif
+ - .mp4, .ogg, .webm
+ - .doc, .docx, .odt
+ - .xls, .xlsx, .csv
+ - .pdf
+
 Payload:
 
 ```Javascript
