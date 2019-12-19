@@ -11,6 +11,7 @@ Versão 2.0.0
 * mime-type
 * upload_tipo_cod
 * data
+* sha1
 * checksum
 
 **Extensões suportadas**
@@ -33,7 +34,8 @@ Payload:
             2,
             11
          ],
-         "data":"/9j/4R1IRXhpZgAATU0AKgAAAAgADAEAAAMAAAABA80AAAEBAAMAAAABAmcAAAECAAMAAAADAAAAngEGAA..."
+         "data":"/9j/4R1IRXhpZgAATU0AKgAAAAgADAEAAAMAAAABA80AAAEBAAMAAAABAmcAAAECAAMAAAADAAAAngEGAA...",
+         "sha1": "(sha1 checksum do b64 na key data)"
       }
    ],
    "checksum":"abcdddddd",
